@@ -1,1 +1,340 @@
-{"app":{"demo":"Demo data","name":"Talmo","tagline":"Studio Planner"},"calendar":{"eventsTitle":"Events on this day","noEvents":"No events scheduled for this day.","subtitle":"Reviews, deadlines and site visits for November 2026","title":"Calendar"},"common":{"arabic":"العربية","atRisk":"At risk","complete":"Complete","deadline":"Deadline","delete":"Delete","english":"English","inOffice":"In office","language":"Language","moveLeft":"Move left","moveRight":"Move right","moveTo":"Move to","onTrack":"On track","remote":"Remote","resetDemo":"Reset demo data","review":"Review","siteVisit":"Site visit","viewDetails":"View details"},"days":{"fri":"Friday","mon":"Monday","thu":"Thursday","tue":"Tuesday","wed":"Wednesday"},"nav":{"calendar":"Calendar","planner":"Planner","projects":"Projects","reports":"Reports","studio":"Studio","tasks":"Tasks","team":"Team"},"planner":{"noTasks":"Nothing planned for this day yet.","subtitle":"Drag the week around with the move buttons — every change is saved.","title":"Week planner"},"projects":{"deadline":"Deadline","lead":"Lead architect","progress":"Progress","status":"Status","subtitle":"Every live project in the studio, at a glance","title":"Projects"},"reports":{"completedTitle":"Tasks completed this week","deadlinesTitle":"Upcoming deadlines","hoursTitle":"Hours logged per project","hoursUnit":"hours","subtitle":"A quick weekly summary for the studio","title":"Reports"},"studio":{"nextButton":"View details","nextDate":"Monday, 30 November 2026","nextDesc":"Massing models and facade options for the new library wing. Bring the 1:200 model and the sun study.","nextTime":"10:00 – 11:30","nextTitle":"Next up: Library massing review","portfolioTitle":"Portfolio progress","statsActive":"Active projects","statsDeadlines":"Deadlines this week","statsInToday":"People in today","subtitle":"Friday, 27 November 2026 · Studio floor, 09:15","tableName":"Person","tableStatus":"Status","tableWork":"Working on","title":"Today on the floor","todayTitle":"Today on the floor"},"tasks":{"addButton":"Add task","completed":"completed","empty":"No tasks yet. Add the first one above.","formAssignee":"Assignee","formDay":"Day","formProject":"Project","formTitle":"Add a task","formTitleLabel":"Task title","formTitlePlaceholder":"e.g. Finalise facade material board","markDone":"Mark done","markUndone":"Mark not done","subtitle":"Everything the studio has to do, in one list","title":"Tasks"},"team":{"role":"Role","status":"Status","subtitle":"Who does what — and where they are working today","title":"Team"},"weekdays":{"fri":"Fri","mon":"Mon","sat":"Sat","sun":"Sun","thu":"Thu","tue":"Tue","wed":"Wed"}}
+{
+  "nav": {
+    "links": [
+      "Studio",
+      "Capacity",
+      "Pricing"
+    ],
+    "cta": "Book a demo",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Studio planning",
+    "title": "Who is in the studio on Thursday, and what is on the table.",
+    "subtitle": "Talmo plans a design or ceramics studio by bench, not by task list. It knows a bench holds one person and one project, that glazing needs the kiln, and that a shoot needs the north room empty.",
+    "cta": "Start planning",
+    "secondary": "See a studio week",
+    "note": "For studios of 3 to 30 makers.",
+    "panel": {
+      "title": "Studio A · week 12",
+      "chartTitle": "Bench hours booked",
+      "colName": "Project",
+      "colOwner": "Bench",
+      "colStatus": "Stage",
+      "colValue": "Due",
+      "kpis": [
+        {
+          "label": "Benches",
+          "value": "6",
+          "delta": "in use 5"
+        },
+        {
+          "label": "Kiln",
+          "value": "3",
+          "delta": "firings"
+        },
+        {
+          "label": "Committed",
+          "value": "82%",
+          "delta": "of hours"
+        },
+        {
+          "label": "Slip",
+          "value": "2",
+          "delta": "projects"
+        }
+      ],
+      "bars": [
+        14,
+        18,
+        22,
+        19,
+        26,
+        21,
+        12
+      ],
+      "rows": [
+        {
+          "name": "Dinner set — 12 pcs",
+          "owner": "Bench 2",
+          "status": "Glazing",
+          "tone": "warn",
+          "value": "Thu"
+        },
+        {
+          "name": "Vase series",
+          "owner": "Bench 4",
+          "status": "Throwing",
+          "tone": "good",
+          "value": "Fri"
+        },
+        {
+          "name": "Client shoot",
+          "owner": "North room",
+          "status": "Blocked",
+          "tone": "bad",
+          "value": "Wed"
+        },
+        {
+          "name": "Tile samples",
+          "owner": "Bench 1",
+          "status": "Drying",
+          "tone": "good",
+          "value": "Mon"
+        }
+      ]
+    }
+  },
+  "kpis": {
+    "items": [
+      {
+        "value": "6",
+        "label": "Benches",
+        "delta": "one maker each"
+      },
+      {
+        "value": "82%",
+        "label": "Hours committed",
+        "delta": "this week"
+      },
+      {
+        "value": "3",
+        "label": "Kiln firings",
+        "delta": "scheduled"
+      },
+      {
+        "value": "2",
+        "label": "Projects slipping",
+        "delta": "flagged"
+      }
+    ]
+  },
+  "tabs": {
+    "eyebrow": "How it works",
+    "title": "Benches, kiln, rooms",
+    "items": [
+      {
+        "label": "Benches",
+        "title": "A bench holds one project",
+        "body": "Assign a maker and a project to a bench for a half-day. Talmo refuses the double booking instead of letting two people find out on Thursday.",
+        "bullets": [
+          "Half-day blocks",
+          "One project per bench",
+          "Maker skill tags"
+        ]
+      },
+      {
+        "label": "Kiln",
+        "title": "The kiln is the bottleneck",
+        "body": "Firings are scheduled like a machine: load, fire, cool. A glazing stage that has no firing booked before its due date is flagged.",
+        "bullets": [
+          "Firing calendar",
+          "Cool-down buffer",
+          "Load capacity per firing"
+        ]
+      },
+      {
+        "label": "Rooms",
+        "title": "Shoots need the room empty",
+        "body": "A shoot or a client visit blocks the north room and every bench in it. The studio sees the cost of that booking in bench hours.",
+        "bullets": [
+          "Room blocks",
+          "Bench hours lost shown",
+          "Client visit log"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "In the studio",
+    "title": "What the studio manager checks",
+    "intro": "Four screens for a Monday morning with a kiln full and two deadlines.",
+    "items": [
+      {
+        "title": "The week by bench",
+        "body": "Six columns, half-day rows. Empty cells are the only thing you can book into."
+      },
+      {
+        "title": "Kiln queue",
+        "body": "What is waiting to fire, how full the next load is, and which project misses its date if it waits."
+      },
+      {
+        "title": "Maker hours",
+        "body": "Committed hours per maker, so a freelance day is booked when there is real work, not when the studio panics."
+      },
+      {
+        "title": "Client visits",
+        "body": "Every visit and shoot on the same calendar, with the bench hours it costs."
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "Why we built it",
+    "title": "Three makers, one kiln, one whiteboard",
+    "body": "A ceramics studio in Cairo ran on a whiteboard and a group chat. The kiln was booked twice on a Thursday and a client shoot landed on a day the north room was full of drying work. Talmo began as a shared calendar with one rule: a bench and a kiln can each hold one thing at a time.",
+    "bullets": [
+      "Built with a 6-bench studio",
+      "Kiln-first scheduling",
+      "Used since the spring collection"
+    ],
+    "photoAlt": "Hands shaping clay on a studio bench",
+    "caption": "Studio A, Cairo"
+  },
+  "integrations": {
+    "title": "Fits the studio's tools",
+    "items": [
+      "Google Calendar",
+      "Notion",
+      "Dropbox",
+      "Instagram",
+      "QuickBooks",
+      "Sheets",
+      "Slack",
+      "Stripe"
+    ]
+  },
+  "proof": {
+    "quote": "The kiln double booking was the whole problem. Now the week is planned around it and the whiteboard is gone.",
+    "attribution": "Nour El-Sayed",
+    "role": "Studio manager, 6 benches"
+  },
+  "plans": {
+    "eyebrow": "Pricing",
+    "title": "Per studio",
+    "intro": "Unlimited makers on every plan.",
+    "badge": "30 days free",
+    "items": [
+      {
+        "name": "Small studio",
+        "price": "$24",
+        "period": "/ month",
+        "blurb": "Up to 4 benches",
+        "features": [
+          "Bench calendar",
+          "Kiln queue",
+          "Room blocks",
+          "Arabic and English"
+        ],
+        "cta": "Start planning",
+        "featured": false
+      },
+      {
+        "name": "Studio",
+        "price": "$59",
+        "period": "/ month",
+        "blurb": "Up to 12 benches",
+        "features": [
+          "Everything in Small",
+          "Maker hours",
+          "Client visits",
+          "Slip warnings",
+          "Priority support"
+        ],
+        "cta": "Book a demo",
+        "featured": true
+      },
+      {
+        "name": "Multi-site",
+        "price": "Talk to us",
+        "period": "",
+        "blurb": "Two studios or more",
+        "features": [
+          "Shared makers",
+          "Per-site kilns",
+          "Consolidated hours",
+          "Named manager"
+        ],
+        "cta": "Talk to us",
+        "featured": false
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Before you move the whiteboard",
+    "items": [
+      {
+        "q": "Can makers book their own bench?",
+        "a": "Yes, within the hours the studio opens, and the manager can lock a bench for a project."
+      },
+      {
+        "q": "What if we have two kilns?",
+        "a": "Each kiln is its own resource with its own load capacity and cooling buffer."
+      },
+      {
+        "q": "Does it handle Arabic?",
+        "a": "The whole interface, and project names in either language."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Next",
+    "title": "Put one week in Talmo",
+    "body": "Enter your benches and your next kiln firing. If the week does not make more sense than the whiteboard, stop there.",
+    "bullets": [
+      "One week is enough",
+      "No card needed",
+      "Import from a calendar"
+    ],
+    "note": "We will set up your benches with you."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Work email",
+    "message": "Benches and kilns",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@studio.com",
+    "messagePlaceholder": "6 benches, 1 kiln",
+    "submit": "Book a demo",
+    "success": "Booked. We will send two times this week.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Talmo plans a design or ceramics studio by bench, kiln and room, so two people never turn up for the same bench or the same firing.",
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          "Bench calendar",
+          "Kiln queue",
+          "Rooms",
+          "Integrations"
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          "About",
+          "Studios",
+          "Security",
+          "Status"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "Book a demo",
+          "Support",
+          "WhatsApp"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Talmo, Cairo",
+    "top": "Back to top",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "TALMO — Who is in the studio on Thursday, and what is on the table.",
+    "description": "Talmo plans a design or ceramics studio by bench, not by task list. It knows a bench holds one person and one project, that glazing needs the kiln, and that a shoot needs the north"
+  }
+}
